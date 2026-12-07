@@ -27,7 +27,6 @@
 - [Урок 6. HTTP, SMTP, FTP](lectures/06-http-smtp-ftp/)
 
 - [Опорные конспекты из домашнего задания](lectures/homework-system-programming-notes/)
-- [Вопросы к дифференцированному зачёту](lectures/homework-exam-questions/)
 
 ## Просмотр работ
 
