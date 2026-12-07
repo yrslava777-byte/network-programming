@@ -65,41 +65,41 @@ clang++ -std=c++17 -pthread main.cpp tcp.cpp -o app
 
 ### 1. main.cpp
 
-![1](../../assets/000.jpg)
+![1](../_assets/000.jpg)
 
 ### 2. main.cpp
 
-![2](../../assets/001.jpg)
+![2](../_assets/001.jpg)
 
 ### 3. tcp.hpp
 
-![3](../../assets/002.jpg)
+![3](../_assets/002.jpg)
 
 ### 4. tcp.hpp
 
-![4](../../assets/003.jpg)
+![4](../_assets/003.jpg)
 
 ### 5. tcp.cpp
 
-![5](../../assets/004.jpg)
+![5](../_assets/004.jpg)
 
 ### 6. tcp.cpp
 
-![6](../../assets/005.jpg)
+![6](../_assets/005.jpg)
 
 ### 7. tcp.cpp
 
-![7](../../assets/006.jpg)
+![7](../_assets/006.jpg)
 
 ### 8. tcp.cpp
 
-![8](../../assets/007.jpg)
+![8](../_assets/007.jpg)
 
 ### 9. CMakeLists.txt
 
-![9](../../assets/008.jpg)
+![9](../_assets/008.jpg)
 
 ### 10. Результат.txt
 
-![10](../../assets/009.jpg)
+![10](../_assets/009.jpg)
 

@@ -87,101 +87,101 @@ clang++ -std=c++17 -pthread poll_client.cpp -o poll_client
 
 ### 1. thread_server.cpp
 
-![1](../../assets/018.jpg)
+![1](../_assets/018.jpg)
 
 ### 2. thread_server.cpp
 
-![2](../../assets/019.jpg)
+![2](../_assets/019.jpg)
 
 ### 3. thread_server.cpp
 
-![3](../../assets/020.jpg)
+![3](../_assets/020.jpg)
 
 ### 4. thread_client.cpp
 
-![4](../../assets/021.jpg)
+![4](../_assets/021.jpg)
 
 ### 5. thread_client.cpp
 
-![5](../../assets/022.jpg)
+![5](../_assets/022.jpg)
 
 ### 6. poll_server.cpp
 
-![6](../../assets/023.jpg)
+![6](../_assets/023.jpg)
 
 ### 7. poll_server.cpp
 
-![7](../../assets/024.jpg)
+![7](../_assets/024.jpg)
 
 ### 8. poll_server.cpp
 
-![8](../../assets/025.jpg)
+![8](../_assets/025.jpg)
 
 ### 9. poll_client.cpp
 
-![9](../../assets/026.jpg)
+![9](../_assets/026.jpg)
 
 ### 10. poll_client.cpp
 
-![10](../../assets/027.jpg)
+![10](../_assets/027.jpg)
 
 ### 11. net.hpp
 
-![11](../../assets/028.jpg)
+![11](../_assets/028.jpg)
 
 ### 12. net.hpp
 
-![12](../../assets/029.jpg)
+![12](../_assets/029.jpg)
 
 ### 13. net.hpp
 
-![13](../../assets/030.jpg)
+![13](../_assets/030.jpg)
 
 ### 14. net.hpp
 
-![14](../../assets/031.jpg)
+![14](../_assets/031.jpg)
 
 ### 15. platform.hpp
 
-![15](../../assets/032.jpg)
+![15](../_assets/032.jpg)
 
 ### 16. platform.hpp
 
-![16](../../assets/033.jpg)
+![16](../_assets/033.jpg)
 
 ### 17. platform.hpp
 
-![17](../../assets/034.jpg)
+![17](../_assets/034.jpg)
 
 ### 18. platform.hpp
 
-![18](../../assets/035.jpg)
+![18](../_assets/035.jpg)
 
 ### 19. platform.hpp
 
-![19](../../assets/036.jpg)
+![19](../_assets/036.jpg)
 
 ### 20. platform.hpp
 
-![20](../../assets/037.jpg)
+![20](../_assets/037.jpg)
 
 ### 21. CMakeLists.txt
 
-![21](../../assets/038.jpg)
+![21](../_assets/038.jpg)
 
 ### 22. poll результат.txt
 
-![22](../../assets/039.jpg)
+![22](../_assets/039.jpg)
 
 ### 23. poll результат.txt
 
-![23](../../assets/040.jpg)
+![23](../_assets/040.jpg)
 
 ### 24. thread результат.txt
 
-![24](../../assets/041.jpg)
+![24](../_assets/041.jpg)
 
 ### 25. thread результат.txt
 
-![25](../../assets/042.jpg)
+![25](../_assets/042.jpg)
 
