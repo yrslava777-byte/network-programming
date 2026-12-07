@@ -7,4 +7,4 @@
 - [TCP и UDP сокеты](04-tcp-udp/)
 - [Unicast, broadcast, multicast](05-unicast-broadcast-multicast/)
 - [HTTP, SMTP и FTP](06-http-smtp-ftp/)
-- [Опорные конспекты по системному программированию](homework-system-programming-notes/)
+- [Лекция 7. Опорные конспекты по системному программированию](07-system-programming-notes/)

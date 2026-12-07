@@ -26,7 +26,7 @@
 - [Урок 5. Unicast, broadcast, multicast](lectures/05-unicast-broadcast-multicast/)
 - [Урок 6. HTTP, SMTP, FTP](lectures/06-http-smtp-ftp/)
 
-- [Опорные конспекты из домашнего задания](lectures/homework-system-programming-notes/)
+- [Лекция 7. Опорные конспекты по системному программированию](lectures/07-system-programming-notes/)
 
 ## Просмотр работ
 
