@@ -1,0 +1,10 @@
+Applicant: Ярослава
+Problem: Не работает сетевой принтер
+Priority: 3
+Resolution time: 1.5 hours
+---
+Applicant: Ярослава
+Problem: Не работает сетевой принтер
+Priority: 3
+Resolution time: 1.5 hours
+---

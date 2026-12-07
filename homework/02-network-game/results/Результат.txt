@@ -1,0 +1,12 @@
+СЕРВЕР
+Waiting for two players: 55301
+Player 1 connected
+Player 2 connected
+Player 1: Rock; player 2: Scissors
+Result sent to both players
+
+КЛИЕНТ 1
+1 - Rock, 2 - Scissors, 3 - Paper: Result: Win
+
+КЛИЕНТ 2
+1 - Rock, 2 - Scissors, 3 - Paper: Result: Loss

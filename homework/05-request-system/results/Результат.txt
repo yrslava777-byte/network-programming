@@ -1,0 +1,11 @@
+СЕРВЕР
+Support server ready: 55204
+Applicant: Ярослава
+Problem: Не работает сетевой принтер
+Priority: 3
+Resolution time: 1.5 hours
+
+КЛИЕНТ
+Applicant: Problem: Priority (1 low, 2 normal, 3 high): Resolution time in hours (e.g. 1.5): Request saved to requests.txt
+
+Проверка: обмен выполнен, данные совпадают.

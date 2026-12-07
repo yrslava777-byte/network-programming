@@ -1,0 +1,10 @@
+СЕРВЕР
+Server ready: 55200
+Received string: Hello TCP
+Received vector: 1 2 3 255 
+
+КЛИЕНТ
+Echo: Hello TCP
+Vector echoed: 1 2 3 255 
+
+Проверка: обмен выполнен, данные совпадают.
